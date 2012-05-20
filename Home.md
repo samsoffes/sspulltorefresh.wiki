@@ -1,1 +1,1 @@
-Welcome to the sspulltorefresh wiki!
+Read the [documentation](https://github.com/samsoffes/sspulltorefresh#readme) or see the [applications using SSPullToRefresh](https://github.com/samsoffes/sspulltorefresh/wiki/Applications).
