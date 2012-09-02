@@ -4,3 +4,4 @@ If you're using SSPullToRefresh in your application add it here.
 * [Photozeen](http://photozeen.com) by [@limenutt](https://github.com/limenutt), [@yas375](https://github.com/yas375), [@RayAnd](https://github.com/RayAnd)
 * [Parking Defenders](http://www.parkingd.com) by [@ozzotto](https://github.com/ozzotto), [@djsolid](https://github.com/djsolid)
 * [Paramyths](http://thememelab.com/THE_MEME_LAB/Paramyths.html) by [@_thememe](https://twitter.com/_thememe) Developer: [@mlkral](https://twitter.com/mlkral)
+* [Sugoi for MyAnimeList](http://nightlyventures.com/sugoi) by [@richardvenneman](https://github.com/richardvenneman)
