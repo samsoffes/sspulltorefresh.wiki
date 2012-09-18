@@ -5,4 +5,4 @@ If you're using SSPullToRefresh in your application add it here.
 * [Parking Defenders](http://www.parkingd.com) by [@ozzotto](https://github.com/ozzotto), [@djsolid](https://github.com/djsolid)
 * [Paramyths](http://thememelab.com/THE_MEME_LAB/Paramyths.html) by [@_thememe](https://twitter.com/_thememe) Developer: [@mlkral](https://twitter.com/mlkral)
 * [Sugoi for MyAnimeList](http://nightlyventures.com/sugoi) by [@richardvenneman](https://github.com/richardvenneman)
-* [Fishbowl - continue the conversation](http://myfishbowl.com) by [@roland9](https://twitter.com/roland9)
+* [Fishbowl - social networking](http://myfishbowl.com) by Fishbowl team and [@roland9](https://twitter.com/roland9) 
