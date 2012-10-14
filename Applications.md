@@ -7,4 +7,4 @@ If you're using SSPullToRefresh in your application add it here.
 * [Sugoi for MyAnimeList](http://nightlyventures.com/sugoi) by [@richardvenneman](https://github.com/richardvenneman)
 * [Fishbowl - social networking](http://myfishbowl.com) by Fishbowl team and [@roland9](https://twitter.com/roland9)
 * [PowerGrades](http://techno-magic.com/pg) by [@gomollon](http://twitter.com/gomollon)
-* [Dashr](https://www.twitter.com/DashrApp) by [@larcus94](https://github.com/larcus94)
+* [Dashr](http://twitter.com/#!/DashrApp) by [@larcus94](https://github.com/larcus94)
