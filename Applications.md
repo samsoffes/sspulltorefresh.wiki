@@ -10,3 +10,4 @@ If you're using SSPullToRefresh in your application add it here.
 * [Dashr](http://twitter.com/#!/DashrApp) by [@larcus94](https://github.com/larcus94)
 * ServerMarket [store](https://itunes.apple.com/de/app/servermarket/id534342019?mt=8)/[github](https://github.com/tobiasbischoff/ServerMarket) by [@tobiasbischoff](https://github.com/tobiasbischoff/)
 * [Gamblino](http://gamblino.com) by [@nilsou](http://twitter.com/nilsou) for [@casserolelabs](http://twitter.com/casserolelabs).
+* [Discoverful](http://discoverful.com) by [@discoverfulapp](http://twitter.com/discoverfulapp)
