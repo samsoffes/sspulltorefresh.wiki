@@ -1,6 +1,7 @@
 If you're using SSPullToRefresh in your application add it here.
 
 * [Cheddar](https://cheddarapp.com) by [@soffes](https://github.com/soffes)
+* [Shares](http://getsharesapp.com) by [@soffes](https://github.com/soffes)
 * [Seesaw](https://seesaw.co) by [@seesawco](https://github.com/seesawco)
 * [Photozeen](http://photozeen.com) by [@limenutt](https://github.com/limenutt), [@yas375](https://github.com/yas375), [@RayAnd](https://github.com/RayAnd)
 * [Parking Defenders](http://www.parkingd.com) by [@ozzotto](https://github.com/ozzotto), [@djsolid](https://github.com/djsolid)
