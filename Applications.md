@@ -14,4 +14,4 @@ If you're using SSPullToRefresh in your application add it here.
 * [Gamblino](http://gamblino.com) by [@nilsou](http://twitter.com/nilsou) for [@casserolelabs](http://twitter.com/casserolelabs).
 * [Discoverful](http://discoverful.com) by [@discoverfulapp](http://twitter.com/discoverfulapp)
 * [Star Trek into Darkness](http://www.startrekmovie.com/startrekapp/)
-* [Conditions for iOS](http://conditionsapp.com) by [@jakemarsh](http://github.com/jakemarsh)
+* [Conditions](http://conditionsapp.com) by [@jakemarsh](http://github.com/jakemarsh)
