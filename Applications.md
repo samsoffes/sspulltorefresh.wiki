@@ -15,3 +15,4 @@ If you're using SSPullToRefresh in your application add it here.
 * [Discoverful](http://discoverful.com) by [@discoverfulapp](http://twitter.com/discoverfulapp)
 * [Star Trek into Darkness](http://www.startrekmovie.com/startrekapp/)
 * [Conditions](http://conditionsapp.com) by [@jakemarsh](http://github.com/jakemarsh)
+* [WebArchiv](https://itunes.apple.com/en/app/knoch.webarchiv/id616691163?mt=8) by D.Knoch GmbH, Developer: [@aberger_](https://github.com/aberger)
