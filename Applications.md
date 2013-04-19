@@ -1,8 +1,10 @@
 If you're using SSPullToRefresh in your application add it here.
 
+* [Pinterest](http://pinterest.com)
 * [Cheddar](https://cheddarapp.com) by [@soffes](https://github.com/soffes)
 * [Shares](http://getsharesapp.com) by [@soffes](https://github.com/soffes)
 * [Seesaw](https://seesaw.co) by [@seesawco](https://github.com/seesawco)
+* [Conditions](http://conditionsapp.com) by [@jakemarsh](http://github.com/jakemarsh)
 * [Photozeen](http://photozeen.com) by [@limenutt](https://github.com/limenutt), [@yas375](https://github.com/yas375), [@RayAnd](https://github.com/RayAnd)
 * [Parking Defenders](http://www.parkingd.com) by [@ozzotto](https://github.com/ozzotto), [@djsolid](https://github.com/djsolid)
 * [Paramyths](http://thememelab.com/THE_MEME_LAB/Paramyths.html) by [@_thememe](https://twitter.com/_thememe) Developer: [@mlkral](https://twitter.com/mlkral)
@@ -14,5 +16,4 @@ If you're using SSPullToRefresh in your application add it here.
 * [Gamblino](http://gamblino.com) by [@nilsou](http://twitter.com/nilsou) for [@casserolelabs](http://twitter.com/casserolelabs).
 * [Discoverful](http://discoverful.com) by [@discoverfulapp](http://twitter.com/discoverfulapp)
 * [Star Trek into Darkness](http://www.startrekmovie.com/startrekapp/)
-* [Conditions](http://conditionsapp.com) by [@jakemarsh](http://github.com/jakemarsh)
 * [WebArchiv](https://itunes.apple.com/en/app/knoch.webarchiv/id616691163?mt=8) by D.Knoch GmbH, Developer: [@aberger_](https://github.com/aberger)
