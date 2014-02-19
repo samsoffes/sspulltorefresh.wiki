@@ -21,3 +21,4 @@ If you're using SSPullToRefresh in your application add it here.
 * [WebArchiv](https://itunes.apple.com/en/app/knoch.webarchiv/id616691163?mt=8) by D.Knoch GmbH, Developer: [@aberger_](https://github.com/aberger)
 * [free2go for car2go](https://itunes.apple.com/us/app/free2go/id627778528) by [@davidolesch](https://github.com/davidolesch)
 * [Spowit](http://www.spowit.com) by [@Nykho](http://github.com/Nykho)
+* [SidMini](http://www.sidmini.com) by [@OliEdis](http://twitter.com/oliedis)
