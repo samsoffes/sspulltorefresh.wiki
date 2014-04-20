@@ -1,5 +1,4 @@
 If you're using SSPullToRefresh in your application add it here.
-
 * [Pinterest](http://pinterest.com)
 * [Shares](http://getsharesapp.com) by [@soffes](https://github.com/soffes)
 * [Cheddar](https://cheddarapp.com) by [@soffes](https://github.com/soffes)
@@ -22,3 +21,4 @@ If you're using SSPullToRefresh in your application add it here.
 * [free2go for car2go](https://itunes.apple.com/us/app/free2go/id627778528) by [@davidolesch](https://github.com/davidolesch)
 * [Spowit](http://www.spowit.com) by [@Nykho](http://github.com/Nykho)
 * [SidMini](http://www.sidmini.com) by [@OliEdis](http://twitter.com/oliedis)
+* [爱合伙](http://aihehuo.me)
