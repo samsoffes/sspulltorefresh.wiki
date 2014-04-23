@@ -22,3 +22,4 @@ If you're using SSPullToRefresh in your application add it here.
 * [Spowit](http://www.spowit.com) by [@Nykho](http://github.com/Nykho)
 * [SidMini](http://www.sidmini.com) by [@OliEdis](http://twitter.com/oliedis)
 * [爱合伙](http://aihehuo.me)
+* [devPlan](https://itunes.apple.com/pl/app/id861338258?mt=8) by [@cojoj](https://github.com/cojoj)
