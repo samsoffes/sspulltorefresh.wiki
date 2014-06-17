@@ -1,5 +1,6 @@
 If you're using SSPullToRefresh in your application add it here.
 * [Pinterest](http://pinterest.com)
+* [Imaggle](http://imaggle.com)
 * [Shares](http://getsharesapp.com) by [@soffes](https://github.com/soffes)
 * [Cheddar](https://cheddarapp.com) by [@soffes](https://github.com/soffes)
 * [Shares](http://getsharesapp.com) by [@soffes](https://github.com/soffes)
