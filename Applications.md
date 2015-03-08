@@ -22,6 +22,6 @@ If you're using SSPullToRefresh in your application add it here.
 * [free2go for car2go](https://itunes.apple.com/us/app/free2go/id627778528) by [@davidolesch](https://github.com/davidolesch)
 * [Spowit](http://www.spowit.com) by [@Nykho](http://github.com/Nykho)
 * [SidMini](http://www.sidmini.com) by [@OliEdis](http://twitter.com/oliedis)
-* [爱合伙](http://aihehuo.me)
+* [爱合伙](http://aihehuo.com)
 * [devPlan](https://itunes.apple.com/pl/app/id861338258?mt=8) by [@cojoj](https://github.com/cojoj)
 * [Seed Control](http://appstore.com/seedcontrol) by [@SeedLabsInc](http://twitter.com/seedlabsinc)
