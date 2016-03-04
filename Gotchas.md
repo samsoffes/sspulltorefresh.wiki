@@ -2,7 +2,7 @@
 If the controller your UIScrollView is embedded in 
 * has automaticallyAdjustsScrollViewInsets set to YES
 * has edgesForExtendedLayout the default value UIRectEdgeAll
-* has visible tab bar and/or navigation bar
+* has visible tab bar and/or navigation bar  
 than the default implementation of SSPullToRefreshView will not consider this scenario, everythings seems to be normal till the first pulldown action triggered, after that the top and the bottom lines of the scrollview will go under the navigation and/or the tabbar.
 One workaround can be to turning off automaticallyAdjustsScrollViewInsets in the controller and pre-set the contentInset for the scrollview, like:
 
