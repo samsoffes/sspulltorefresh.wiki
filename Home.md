@@ -1,1 +1,1 @@
-Read the [documentation](https://github.com/soffes/sspulltorefresh#readme), [documentation](https://github.com/soffes/sspulltorefresh#readme) or see the [applications using SSPullToRefresh](https://github.com/soffes/sspulltorefresh/wiki/Applications).
+Read the [documentation](https://github.com/soffes/sspulltorefresh#readme), [gotchas](https://github.com/samsoffes/sspulltorefresh/wiki/Gotchas) or see the [applications using SSPullToRefresh](https://github.com/soffes/sspulltorefresh/wiki/Applications).
