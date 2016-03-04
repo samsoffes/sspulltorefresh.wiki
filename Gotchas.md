@@ -8,7 +8,7 @@ One workaround can be to turning off automaticallyAdjustsScrollViewInsets in the
 
 > 
 >    ...  
->    CGSize tabBarSize = [[[self tabBarController] tabBar] bounds].size;  
+>    CGSize tabBarSize = self.tabBarController.tabBar.bounds.size;  
 >    CGSize navBarSize = self.navigationController.navigationBar.frame.size;  
 >    self.tableView.contentInset = UIEdgeInsets { navBarSize.height, 0, tabBarSize.height, 0 };          
 >    mPullToRefreshView = [[SSPullToRefreshView alloc] initWithScrollView:self.tableView delegate:self];  
